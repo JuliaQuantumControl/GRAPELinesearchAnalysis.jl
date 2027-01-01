@@ -13,7 +13,7 @@ Install the package with
 ] add GRAPELinesearchAnalysis
 ~~~
 
-The package relies on functions of GRAPE that are only stable within bugfix releases. Therefore, each release of `GRAPELinesearchAnalysis` supports a single minor version of GRAPE. Version 0.8 requires GRAPE 1.2.
+The package relies on functions of GRAPE that are only stable within bugfix releases. Therefore, each release of `GRAPELinesearchAnalysis` supports a single minor version of GRAPE. Version 0.8 requires GRAPE 1.2; the development version requires GRAPE 1.4.
 
 
 ## Usage
