@@ -8,6 +8,8 @@ For earlier releases, see the [GitHub Releases](https://github.com/JuliaQuantumC
 
 ## [Unreleased]
 
+* Changed: `GRAPELinesearchAnalysis` now requires GRAPE 1.4 [[#12]]
+
 
 ## [v0.8.0] — 2026-09-17
 
@@ -34,4 +36,5 @@ For earlier releases, see the [GitHub Releases](https://github.com/JuliaQuantumC
 [Unreleased]: https://github.com/JuliaQuantumControl/GRAPELinesearchAnalysis.jl/compare/v0.8.0..HEAD
 [v0.8.0]: https://github.com/JuliaQuantumControl/GRAPELinesearchAnalysis.jl/releases/tag/v0.8.0
 [v0.7.2]: https://github.com/JuliaQuantumControl/GRAPELinesearchAnalysis.jl/releases/tag/v0.7.2
+[#12]: https://github.com/JuliaQuantumControl/GRAPELinesearchAnalysis.jl/pull/12
 [#3]: https://github.com/JuliaQuantumControl/GRAPELinesearchAnalysis.jl/pull/3
